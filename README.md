@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 翠藏－玉石收藏庫存管理系統
 
 手機優先、繁體中文的玉石收藏 PWA 原型。可直接在瀏覽器使用，並加入手機主畫面，像 App 一樣開啟。
@@ -38,3 +39,6 @@ python3 -m http.server 4173
 ## 建議正式版資料表
 
 `users`、`jade_items`、`item_photos`、`sellers`、`orders`、`shipments`、`certificates`、`sales`、`reminders`、`audit_logs`。所有主要表均包含 `user_id`、`created_at`、`updated_at` 及軟刪除欄位；照片存放於私有 Object Storage，資料庫只保存路徑及封面排序。
+=======
+# jade-inventory
+>>>>>>> 2be4c2900dbc1b88dba2cb261a7539e4c3138718
