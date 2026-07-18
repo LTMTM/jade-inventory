@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#1f6b57" />
+  <meta name="description" content="手機優先的玉石收藏庫存管理系統" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>翠藏 · 玉石庫存</title>
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="eyebrow">我的私人收藏</span><h1 id="page-title">翠藏</h1></div>
+    <button class="icon-btn" id="install-btn" hidden aria-label="安裝應用程式">⇩</button>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <nav class="bottom-nav" aria-label="主要選單">
+    <button data-route="home" class="active"><span>⌂</span>首頁</button>
+    <button data-route="inventory"><span>▦</span>庫存</button>
+    <button data-route="add" class="add-nav"><span>＋</span>新增</button>
+    <button data-route="sellers"><span>♙</span>賣家</button>
+    <button data-route="settings"><span>⚙</span>設定</button>
+  </nav>
+
+  <dialog id="confirm-dialog">
+    <h2>移至回收站？</h2><p>藏品不會立即永久刪除，可在設定中還原。</p>
+    <div class="dialog-actions"><button id="cancel-delete" class="secondary">取消</button><button id="confirm-delete" class="danger">移至回收站</button></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
